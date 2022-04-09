@@ -7,7 +7,7 @@ https://github.com/iwanbk/predixy/blob/c15f54e274afc596b8e8cd7fecac70164c95b9ec/
 - not being used in read server
 - not being used in getPrivateConnection & getShareConnection
 
-## Mark server as not good:
+## Mark connection as not good:
 
 ### if not good
 - post EventError
